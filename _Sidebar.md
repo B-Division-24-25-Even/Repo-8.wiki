@@ -1,3 +1,2 @@
-[Home](Home)
+[Home](Hom)
 
-[team 8](team 8)
