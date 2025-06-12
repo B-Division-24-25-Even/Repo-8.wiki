@@ -1,3 +1,4 @@
+
 # 2d design
 ## scissor lift
 ![WhatsApp Image 2025-06-12 at 09 19 29_d798a90d](https://github.com/user-attachments/assets/e415365d-7522-4f3f-820c-d0cd82f247df)
@@ -38,4 +39,5 @@ for dc motor and gripper servo
 for arm
 ![Screenshot 2025-06-11 214714](https://github.com/user-attachments/assets/f1790bbf-be9e-4a18-8b4b-929a586c530b)
 # Bill of material
+![Screenshot 2025-06-12 095750](https://github.com/user-attachments/assets/f73186b1-026a-41b6-96f9-c6cb681fe541)
 
